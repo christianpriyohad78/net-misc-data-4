@@ -1,0 +1,64 @@
+{
+  "title": "Puss in Boots The Last Wish",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Puss in Boots The Last Wish.mp4",
+  "segmentTime": 7,
+  "subtitles": [
+    {
+      "id": "indonesian",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesian.vtt",
+      "sourceFile": "Puss in Boots The Last Wish.Indonesian.srt",
+      "cues": 1485,
+      "default": true
+    },
+    {
+      "id": "indonesian_forced",
+      "lang": "id",
+      "label": "Indonesia (Forced)",
+      "file": "subs/indonesian_forced.vtt",
+      "sourceFile": "Puss in Boots The Last Wish.Indonesian (forced).srt",
+      "cues": 27,
+      "default": false
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "Puss in Boots The Last Wish.English.srt",
+      "cues": 1951,
+      "default": false
+    },
+    {
+      "id": "japanese_forced",
+      "lang": "ja",
+      "label": "Japanese (Forced)",
+      "file": "subs/japanese_forced.vtt",
+      "sourceFile": "Puss in Boots The Last Wish.Japanese (forced).srt",
+      "cues": 33,
+      "default": false
+    }
+  ],
+  "posterSource": "imdb:tt3915174",
+  "createdAt": "2026-12-19T22:23:10Z",
+  "imdbId": "tt3915174",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
